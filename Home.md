@@ -32,8 +32,11 @@ A USB MIDI and USB Audio adapter using a Teensy 4.0 and Teensy Audio Adapter.
 * Enable/Disable CW Decoder
 * Display Decoded CW
 
+# Early Prototype
 
-  
+![Early Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_163929731.jpg)
+![Early Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_164008453.jpg)
+![Early Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_164138061.jpg)
 
 
 
