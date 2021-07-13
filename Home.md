@@ -38,7 +38,7 @@ Front view
 ![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210713_130832689.jpg)
 
 Left side view
-![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_164008453.jpg)
+![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210713_131013521.jpg)
 
 Right Side View
 ![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_164138061.jpg)
