@@ -35,7 +35,7 @@ A USB MIDI and USB Audio adapter using a Teensy 4.0 and Teensy Audio Adapter.
 # Prototype
 
 Front view
-![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_163929731.jpg)
+![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210713_130832689.jpg)
 
 Left side view
 ![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210515_164008453.jpg)
