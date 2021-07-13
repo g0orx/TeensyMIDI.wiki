@@ -43,6 +43,8 @@ Left side view
 Right Side View
 ![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210713_131024977.jpg)
 
+piHPSDR
+![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210713_132707481.jpg)
 
 
 
