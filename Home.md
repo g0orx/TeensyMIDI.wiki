@@ -46,6 +46,12 @@ Right Side View
 piHPSDR
 ![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/PXL_20210713_132707481.jpg)
 
+PCB Front
+![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/TeensyMIDI-front.png)
+
+PCB Back
+![Prototype](https://github.com/g0orx/TeensyMIDI/blob/main/photos/TeensyMIDI-back.png)
+
 
 
 
